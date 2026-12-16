@@ -1,0 +1,21 @@
+{
+  "rim": 81,
+  "root": 79,
+  "slot": 1.65,
+  "face": 2.85,
+  "clear": 0.24,
+  "tip": 0.3,
+  "play": 0.32,
+  "arc": 30.5,
+  "phase": 27.75,
+  "n": 4,
+  "high": 39,
+  "side": 23,
+  "valley": 13.5,
+  "wall": 1.85,
+  "notch": 4.5,
+  "depth": 0.65,
+  "offset": 0.55,
+  "lip": 0.3,
+  "hand": 1
+}
